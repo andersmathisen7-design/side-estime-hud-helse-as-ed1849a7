@@ -1,0 +1,25 @@
+{
+  "name": "Estimè Hud & Helse AS",
+  "short_name": "Estimè Hud &",
+  "description": "Estimè Hud & Helse AS tilbyr hud- og skjønnhetspleie i Kristiansand. Ring oss eller send en e-post for å avtale time.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3d5a4a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
